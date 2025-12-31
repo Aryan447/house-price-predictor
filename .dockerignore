@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+.Python
+venv/
+env/
+.git
+.github
+.gitignore
+README.md
+.pytest_cache
+*.log
+.DS_Store
+.vscode
+.idea
+Jenkinsfile
